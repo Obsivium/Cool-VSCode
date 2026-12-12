@@ -1,77 +1,33 @@
 # Cool VSCode
 
+A personal Visual Studio Code configuration with a compact editor layout, JetBrains Mono typography, dark colors, and Material icons. Adapted from [Elegant VS Code](https://github.com/anantnrg/Elegant-VS-Code).
 
-[![License](https://img.shields.io/badge/License-Unlicense-green)](LICENSE)
+The repository provides [settings.json](settings.json), not an extension pack or an installer.
 
-A professional Visual Studio Code setup focused on enhancing productivity and developer experience. Based on [Elegant-VS-Code](https://github.com/anantnrg/Elegant-VS-Code) with additional customizations.
+## Apply the configuration
 
-## Table of Contents
-- [Features](#features)
-- [Installation](#installation)
-  - [Required Extensions](#required-extensions)
-  - [Configuration Setup](#configuration-setup)
-- [AI Assistant Setup](#ai-assistant-setup)
-- [Additional Notes](#additional-notes)
+1. Install [Visual Studio Code](https://code.visualstudio.com/) and [JetBrains Mono](https://www.jetbrains.com/lp/mono/).
+2. Install the theme and icon extensions below if you want the configured appearance.
+3. Open the Command Palette and choose **Preferences: Open User Settings (JSON)**.
+4. Back up your existing settings, then merge the values you want from this repository's `settings.json`.
+5. Reload VS Code if prompted.
 
-## Features
-- 🎨 Modern dark theme optimized for long coding sessions
-- 🤖 Multiple AI assistants integration (Copilot, Codeium, Cline)
-- 🔄 Smart tag handling for HTML/XML
-- 📊 Enhanced CSV file visualization
-- ⚡ Optimized performance and workflow
+The file uses VS Code's JSON-with-comments format. Review the settings before applying them: it hides the minimap, breadcrumbs, folding controls, and several other editor indicators, moves the sidebar to the right, and sets `security.workspace.trust.untrustedFiles` to `open`. Keep your preferred trust behavior if you do not want that change.
 
-## Installation
+## Appearance extensions
 
-### Required Extensions
-Install the following essential extensions:
+| Extension | Setting |
+| --- | --- |
+| [One Dark Ocean Theme](https://marketplace.visualstudio.com/items?itemName=leonamlvs.vscode-theme-onedarkocean) | `workbench.colorTheme` |
+| [Material Theme Icons](https://marketplace.visualstudio.com/items?itemName=kd3n1z.vscode-material-theme-icons) | `workbench.iconTheme` |
+| [Material Product Icons](https://marketplace.visualstudio.com/items?itemName=PKief.material-product-icons) | `workbench.productIconTheme` |
 
-| Extension | Purpose |
-|-----------|---------|
-| [Codeium](https://marketplace.visualstudio.com/items?itemName=Codeium.codeium) | AI code completion |
-| [Auto Rename Tag](https://marketplace.visualstudio.com/items?itemName=formulahendry.auto-rename-tag) | Automated HTML/XML tag renaming |
-| [Cline](https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev) | Cursor-like AI assistant |
-| [Github Copilot](https://marketplace.visualstudio.com/items?itemName=GitHub.copilot) | AI pair programming |
-| [Github Copilot Chat](https://marketplace.visualstudio.com/items?itemName=GitHub.copilot-chat) | Interactive AI chat |
-| [One Dark Ocean Theme](https://marketplace.visualstudio.com/items?itemName=leonamlvs.vscode-theme-onedarkocean) | Modern dark theme |
-| [Rainbow CSV](https://marketplace.visualstudio.com/items?itemName=mechatroner.rainbow-csv) | CSV file visualization |
-| [Material Product Icons](https://marketplace.visualstudio.com/items?itemName=PKief.material-product-icons) | Icon theme |
-| [Material Theme Icons](https://marketplace.visualstudio.com/items?itemName=kd3n1z.vscode-material-theme-icons) | Icon theme |
+## Optional tools
 
-### Configuration Setup
-1. Install [JetBrains Mono](https://www.jetbrains.com/lp/mono/) font
-2. Open VS Code settings.json file
-3. Copy the contents from the settings.json in this repository
-4. Paste into your settings.json
-5. Restart VS Code if prompted
+The settings include Codeium configuration. Install and sign in to its extension only if you use it; editor appearance does not require an AI service. Copilot, Cline, Rainbow CSV, and language extensions can be added independently to suit your workflow. Follow each extension's current documentation for account and model setup.
 
-## AI Assistant Setup
+Some settings depend on your VS Code version or an extension. If a setting is marked unknown, check its availability in the Settings editor and omit it if unsupported.
 
-### Codeium
-1. Install the extension
-2. Follow the login prompt that appears automatically
+## License
 
-### GitHub Copilot
-1. Click the Copilot icon in the top right corner
-2. Log in with your GitHub account
-3. Wait for the initialization to complete
-
-### Cline
-1. Open the Cline sidebar (robot icon)
-2. Navigate to Cline settings
-3. Set API Provider to: VS Code LM API
-
-#### Using Claude 3.5 Sonnet
-To use Claude 3.5 Sonnet with Cline:
-1. Press `Ctrl + Shift + P` (or `Cmd + Shift + P` on macOS)
-2. Type and select "Chat: Open Chat in Side bar"
-3. Select "claude-3.5-sonnet" from the model dropdown
-4. Write a test message and accept the prompt
-5. Return to Cline settings and select "claude-3.5-sonnet" from Language Model dropdown
-
-## Additional Notes
-- Language-specific extensions (Python, C++, Java, etc.) should be installed separately based on your development needs
-- This setup is regularly maintained and updated
-- For any issues, please check the respective extension documentation or raise an issue in this repository
-
----
-*Happy Coding! 🚀*
+[The Unlicense](LICENSE). See the upstream project for its own attribution and terms.
